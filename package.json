@@ -1,0 +1,28 @@
+{
+  "name": "smartbuy-server",
+  "version": "1.0.0",
+  "description": "SmartBuy 3C backend — scraper + AI proxy",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "axios": "^1.6.7",
+    "cheerio": "^1.0.0-rc.12",
+    "node-cache": "^5.1.2",
+    "dotenv": "^16.4.1",
+    "puppeteer-core": "^21.11.0",
+    "@sparticuz/chromium": "^123.0.0",
+    "express-rate-limit": "^7.2.0",
+    "helmet": "^7.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
